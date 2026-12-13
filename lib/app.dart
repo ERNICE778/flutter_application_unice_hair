@@ -11,7 +11,15 @@ class UniceHairApp extends StatelessWidget {
       title: 'UNICE HAIR',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
+      builder: (context, child) => Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 480),
+          child: child,
+        ),
+      ),
       home: const HomeShell(),
     );
   }
-}
+} 
+
+   
